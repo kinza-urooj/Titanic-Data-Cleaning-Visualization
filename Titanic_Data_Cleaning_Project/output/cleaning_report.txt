@@ -1,0 +1,43 @@
+TITANIC DATA CLEANING REPORT
+========================================
+
+Original Dataset Shape:
+(891, 12)
+
+Cleaned Dataset Shape:
+(891, 11)
+
+Missing Values Remaining:
+PassengerId    0
+Survived       0
+Pclass         0
+Name           0
+Sex            0
+Age            0
+SibSp          0
+Parch          0
+Ticket         0
+Fare           0
+Embarked       0
+dtype: int64
+
+Duplicate Rows Remaining:
+0
+
+Final Columns:
+['PassengerId', 'Survived', 'Pclass', 'Name', 'Sex', 'Age', 'SibSp', 'Parch', 'Ticket', 'Fare', 'Embarked']
+
+Final Data Types:
+PassengerId      int64
+Survived         int64
+Pclass           int64
+Name               str
+Sex                str
+Age            float64
+SibSp            int64
+Parch            int64
+Ticket             str
+Fare           float64
+Embarked           str
+dtype: object
+
